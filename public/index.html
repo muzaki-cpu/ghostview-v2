@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GhostView - TikTok Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GhostView</h1>
+    <p class="subtitle">Lihat & putar video TikTok tanpa watermark</p>
+
+    <form id="tiktok-form">
+      <input
+        type="url"
+        id="url-input"
+        placeholder="Tempel link video TikTok di sini..."
+        required
+      />
+      <button type="submit" id="submit-btn">Tonton</button>
+    </form>
+
+    <p id="status" class="status"></p>
+
+    <div id="result" class="result hidden">
+      <h2 id="video-title"></h2>
+      <p id="video-author" class="author"></p>
+      <video id="video-player" controls playsinline></video>
+      <a id="download-link" class="download-btn" target="_blank" rel="noopener">
+        Download Video
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
